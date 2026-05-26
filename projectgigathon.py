@@ -266,7 +266,7 @@ print("")
 
 print("(", x, ", ", y, ")")
 time.sleep(2)
-print("na szczęście zobaczyłęm te scianę, przez to użyłęm teleportacji")
+print("na szczęście zobaczyłęm te scianę, przez to użyłem teleportacji")
 time.sleep(2)
 print("teleportacja")
 
